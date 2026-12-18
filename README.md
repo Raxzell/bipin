@@ -80,8 +80,6 @@ Then open the local URL Streamlit prints (by default `http://localhost:8501`).
 
 ### Layout
 
-Light theme by default. Switch to dark in the Streamlit menu (top right, Settings, Theme).
-
 - **Top bar**: mode switch (Upload File / Record Audio / Live Mic), `Word List` (Categories, Blacklist, Whitelist) and `Advanced Settings`.
 - **Console**: speech language (Indonesian / English / Mixed), censor effect (`Beep 1000 Hz` or `Mute`), the input for the active mode, and the `Stop` / `Process Audio` (or `Start Live`) buttons.
 - **Advanced Settings**: model accuracy (`Fast (tiny)` or `Accurate (base)`), word matching (Exact / Fuzzy / Phonetic) and similarity threshold, buffer delay, and simulation speed for files (`Fast Process` or `Real-time`).
