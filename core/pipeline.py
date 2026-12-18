@@ -1,6 +1,6 @@
 """Streaming censor pipeline: VAD -> ASR -> Matcher -> RingBuffer masking.
 
-One :class:`CensorPipeline` is the single engine used by both the CLI and the
+One :class:`CensorPipeline` is the single engine behind every input mode of the
 Streamlit app. Feed it audio chunks of any length with :meth:`CensorPipeline.process`;
 it returns the audio that has finished its delay, already censored.
 

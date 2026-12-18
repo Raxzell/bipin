@@ -1,8 +1,10 @@
 # Bipin
 
-Real-Time Profanity & Blacklist Audio Filter. Version 0.1 (modular prototype), built for the Speech Recognition course final project (COMP6822001).
+Real-time profanity and blacklist filter for spoken audio, focused on Indonesian (with English and mixed speech).
 
-Bipin holds audio in a short buffer (1.5 to 5.0 seconds). While the audio waits there, Bipin finds speech, turns it into words, and checks each word against a word list. Banned words get a 1000 Hz beep or silence before the audio plays. All speech recognition runs locally with Faster-Whisper. No external speech recognition API is used.
+Streamers, podcasters and content creators can slip and say a swear word, a regional curse, gaming slang, or a competitor's brand name. Bipin catches those words and covers them with a 1000 Hz beep or silence before the audio plays.
+
+It works by holding the audio in a short buffer (1.5 to 5.0 seconds). While the audio waits there, Bipin finds speech, turns it into words with timestamps, and checks each word against a word list. All speech recognition runs locally on the CPU with Faster-Whisper, so no audio leaves the computer and no external API is used.
 
 ## Features
 
