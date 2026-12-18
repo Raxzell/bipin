@@ -1,6 +1,6 @@
 # Bipin
 
-Real-time profanity and blacklist filter for spoken audio, focused on Indonesian (with English and mixed speech).
+Automated profanity and blacklist filter for spoken audio, focused on Indonesian (with English and mixed speech).
 
 Streamers, podcasters and content creators can slip and say a swear word, a regional curse, gaming slang, or a competitor's brand name. Bipin catches those words and covers them with a 1000 Hz beep or silence before the audio plays.
 
@@ -8,7 +8,7 @@ It works by holding the audio in a short buffer (1.5 to 5.0 seconds). While the 
 
 ## Features
 
-- **Three input modes**: Upload File, Record Audio (in the browser), and Live Mic (real-time, with a live partial transcript).
+- **Three input modes**: Upload File, Record Audio (in the browser), and Live Mic (live mic prototype with a running partial transcript).
 - **Local ASR**: Faster-Whisper `tiny` (fast) or `base` (accurate), int8 on CPU, with Silero VAD in front.
 - **Three matching methods**: Exact, Fuzzy (rapidfuzz) and Phonetic (Indonesian + English sound codes).
 - **Word list**: categories you can turn on or off, a custom blacklist, and a whitelist of safe words.
