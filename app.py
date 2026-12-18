@@ -4,7 +4,7 @@ Run with::
 
     streamlit run app.py
 
-Look and layout follow ``bipin-prototype/`` (an "audio instrument" console):
+Layout is an "audio instrument" console:
 
 * Top bar: wordmark, input mode switch (Upload File / Record Audio / Live Mic),
   "Word List" (word lists drawer) and "Advanced Settings" (technical settings).

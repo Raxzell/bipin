@@ -10,6 +10,11 @@ out/
 # Downloaded models
 models/
 
+# Local-only material (kept on disk, not in the repo)
+bipin-prototype/
+assets/
+mini_prd_technical_spec_bipin.md
+
 # Editors / OS
 .vscode/
 .idea/

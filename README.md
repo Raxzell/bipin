@@ -40,9 +40,6 @@ sound card callback ──> capture thread (full recording) ──> ASR thread (
 | `core/matchers.py` | `ExactMatcher`, `FuzzyMatcher`, `PhoneticMatcher`, whitelist checks, `kamus.json` helpers |
 | `core/buffer.py` | `RingBuffer`, beep / mute masking with 5 ms crossfades |
 | `utils/audio_metrics.py` | Latency tracker, WAV export, dual waveform chart (Plotly) |
-| `assets/Test Case/` | Test clips `TC-01.mp4` to `TC-04.mp4` |
-| `bipin-prototype/` | HTML design prototype that `app.py` follows |
-| `mini_prd_technical_spec_bipin.md` | Product and technical spec |
 
 ### Data contracts
 
@@ -82,7 +79,7 @@ Then open the local URL Streamlit prints (by default `http://localhost:8501`).
 
 ### Layout
 
-The look follows `bipin-prototype/`. Light theme by default. Switch to dark in the Streamlit menu (top right, Settings, Theme).
+Light theme by default. Switch to dark in the Streamlit menu (top right, Settings, Theme).
 
 - **Top bar**: mode switch (Upload File / Record Audio / Live Mic), `Word List` (Categories, Blacklist, Whitelist) and `Advanced Settings`.
 - **Console**: speech language (Indonesian / English / Mixed), censor effect (`Beep 1000 Hz` or `Mute`), the input for the active mode, and the `Stop` / `Process Audio` (or `Start Live`) buttons.
@@ -112,7 +109,7 @@ Category checkboxes, blacklist words, and whitelist words are saved to `kamus.js
 
 ```
 python cli_test.py --selftest
-python cli_test.py "assets/Test Case/TC-01.mp4" --lang id --matcher fuzzy
+python cli_test.py recording.mp4 --lang id --matcher fuzzy
 python cli_test.py clip.mp3 --lang en --matcher phonetic --threshold 85 --delay 3 --mode mute --realtime
 ```
 
