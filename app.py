@@ -13,8 +13,7 @@ Layout is an "audio instrument" console:
 
 All speech recognition runs locally with Faster-Whisper; no external ASR API.
 Vosk is not offered (no official Indonesian model); VoskEngine stays in core/.
-All audio work happens in :class:`core.pipeline.CensorPipeline`, the same engine the
-CLI uses. Live Mic runs it on a background :class:`core.pipeline.LiveRunner`.
+All audio work happens in :class:`core.pipeline.CensorPipeline`. Live Mic runs it on a background :class:`core.pipeline.LiveRunner`.
 """
 
 from __future__ import annotations

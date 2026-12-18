@@ -18,7 +18,7 @@ faster-whisper>=1.1      # tested 1.2.1; Whisper tiny/base int8 + bundled Silero
 # --- Matching ---
 rapidfuzz>=3.6           # tested 3.14.5
 
-# --- Optional (not used by the UI; CLI / roadmap only) ---
-# vosk>=0.3.45                                       # cli_test.py --engine vosk
-# requests>=2.31                                     # cli_test.py --engine cloud (Deepgram)
+# --- Optional (not used by the UI) ---
+# vosk>=0.3.45                                       # VoskEngine
+# requests>=2.31                                     # CloudAPIEngine (Deepgram)
 # PyAudioWPatch>=0.2.12; sys_platform == "win32"     # WASAPI loopback (roadmap)

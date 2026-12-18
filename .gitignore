@@ -14,6 +14,7 @@ models/
 bipin-prototype/
 assets/
 mini_prd_technical_spec_bipin.md
+cli_test.py
 
 # Editors / OS
 .vscode/

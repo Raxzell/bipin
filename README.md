@@ -31,12 +31,11 @@ sound card callback ──> capture thread (full recording) ──> ASR thread (
 | File | Role |
 | --- | --- |
 | `app.py` | Streamlit UI (English): three input modes, word list drawer, advanced settings, result monitor |
-| `cli_test.py` | Command-line test: model-free self-test, or a full run on a file |
 | `kamus.json` | Word list: categories `id_umum`, `id_daerah`, `en_gaming`, `hate_speech`, `slang_ekspresi_ringan`, `custom_blacklist`, plus a `whitelist` |
 | `core/pipeline.py` | `CensorPipeline` runs VAD, ASR, matching, masking and the running transcript. `LiveRunner` runs it live on separate capture and ASR threads. |
 | `core/audio_sources.py` | `FileSimulatorSource`, `DeviceInputSource` (microphone), `StreamResampler`, plus roadmap sources (`WasapiLoopbackSource`, `DeviceOutputSink`) |
 | `core/vad.py` | Silero VAD (ONNX copy bundled with faster-whisper; falls back to PyTorch, then an energy gate) |
-| `core/asr_engines.py` | `FasterWhisperEngine` and hallucination clean-up. `VoskEngine` and `CloudAPIEngine` stay for the CLI only. |
+| `core/asr_engines.py` | `FasterWhisperEngine` and hallucination clean-up. `VoskEngine` and `CloudAPIEngine` stay in the code but are not used by the UI. |
 | `core/matchers.py` | `ExactMatcher`, `FuzzyMatcher`, `PhoneticMatcher`, whitelist checks, `kamus.json` helpers |
 | `core/buffer.py` | `RingBuffer`, beep / mute masking with 5 ms crossfades |
 | `utils/audio_metrics.py` | Latency tracker, WAV export, dual waveform chart (Plotly) |
@@ -104,16 +103,6 @@ Category checkboxes, blacklist words, and whitelist words are saved to `kamus.js
 ### Whitelist
 
 `kamus.json` has a top-level `"whitelist"` for safe words and phrases, for example `assassin` or `anjing laut`. It starts empty. Add words in `Word List`, then `Whitelist`. Every matcher checks the whitelist first. A word or a multi-word phrase on the whitelist is never censored, even when it looks or sounds like a blacklist term.
-
-## CLI
-
-```
-python cli_test.py --selftest
-python cli_test.py recording.mp4 --lang id --matcher fuzzy
-python cli_test.py clip.mp3 --lang en --matcher phonetic --threshold 85 --delay 3 --mode mute --realtime
-```
-
-`--selftest` needs no AI model. It checks the matchers, whitelist, buffer, beep and mute, the pipeline, the live threads, the transcript and the resampler (53 checks). A full run prints the censor log and latency, and writes `out/<name>_censored.wav`. Run `python cli_test.py -h` for all options.
 
 ## Future work / Roadmap
 
