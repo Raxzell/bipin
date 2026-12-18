@@ -1,0 +1,36 @@
+# Bipin - "audio instrument" theme from bipin-prototype/.
+# Light = warm studio aluminum (default), Dark = graphite studio.
+# Switch in the app menu: top right "..." -> Settings -> Theme.
+
+[theme]
+base = "light"
+primaryColor = "#E5481E"
+backgroundColor = "#EFECE5"
+secondaryBackgroundColor = "#E7E3DA"
+textColor = "#181714"
+font = "sans serif"
+baseRadius = "8px"
+
+[theme.light]
+primaryColor = "#E5481E"
+backgroundColor = "#EFECE5"
+secondaryBackgroundColor = "#E7E3DA"
+textColor = "#181714"
+
+[theme.dark]
+primaryColor = "#FF5526"
+backgroundColor = "#121214"
+secondaryBackgroundColor = "#232327"
+textColor = "#F0EFEA"
+
+[server]
+headless = true
+maxUploadSize = 200                   # MB, enough for long demo recordings
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false

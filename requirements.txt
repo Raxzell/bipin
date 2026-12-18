@@ -1,0 +1,24 @@
+# Bipin v0.1 - Real-Time Profanity & Blacklist Audio Filter
+# Python 3.10+. Tested with the versions in the comments.
+
+# --- UI ---
+streamlit>=1.58          # tested 1.58.0 (st.tabs .open/on_change, st.context.theme, st.audio_input)
+plotly>=5.20             # tested 7.2.0
+pandas>=2.0              # tested 2.3.3
+
+# --- Audio core ---
+numpy>=1.24,<2.3         # tested 1.26.4
+scipy>=1.10              # tested 1.15.3 (anti-alias resampler)
+soundfile>=0.12          # tested 0.14.0; .wav native, .mp3 via libsndfile >= 1.1 or ffmpeg
+sounddevice>=0.4.6       # tested 0.5.5; Live Mic
+
+# --- Speech (local only, no external API) ---
+faster-whisper>=1.1      # tested 1.2.1; Whisper tiny/base int8 + bundled Silero VAD (ONNX)
+
+# --- Matching ---
+rapidfuzz>=3.6           # tested 3.14.5
+
+# --- Optional (not used by the UI; CLI / roadmap only) ---
+# vosk>=0.3.45                                       # cli_test.py --engine vosk
+# requests>=2.31                                     # cli_test.py --engine cloud (Deepgram)
+# PyAudioWPatch>=0.2.12; sys_platform == "win32"     # WASAPI loopback (roadmap)

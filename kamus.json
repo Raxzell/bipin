@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "description": "Kamus awal Bipin. Setiap kategori bisa dinyalakan/dimatikan dari UI. Kata ditulis huruf kecil; frasa multi-kata didukung.",
+  "whitelist": [],
+  "categories": {
+    "id_umum": {
+      "label": "Bahasa Indonesia (umum)",
+      "enabled": true,
+      "words": [
+        "anjing",
+        "bangsat",
+        "babi",
+        "bajingan",
+        "brengsek",
+        "keparat",
+        "kampret",
+        "goblok",
+        "tolol",
+        "bego",
+        "idiot",
+        "tai",
+        "sialan",
+        "kontol",
+        "memek",
+        "ngentot",
+        "jembut",
+        "pepek",
+        "perek",
+        "lonte",
+        "sundal",
+        "bacot",
+        "setan",
+        "iblis"
+      ]
+    },
+    "id_daerah": {
+      "label": "Bahasa daerah",
+      "enabled": true,
+      "words": [
+        "asu",
+        "jancok",
+        "jancuk",
+        "dancok",
+        "matamu",
+        "bajigur",
+        "gathel",
+        "goblog",
+        "kehed",
+        "belegug",
+        "pantek",
+        "kanciang",
+        "pukimak",
+        "puki",
+        "kimak",
+        "lancau",
+        "cukimai"
+      ]
+    },
+    "en_gaming": {
+      "label": "Bahasa Inggris & slang game",
+      "enabled": true,
+      "words": [
+        "fuck",
+        "fucking",
+        "motherfucker",
+        "shit",
+        "bullshit",
+        "bitch",
+        "asshole",
+        "bastard",
+        "dick",
+        "pussy",
+        "cunt",
+        "damn",
+        "wtf",
+        "stfu",
+        "noob",
+        "trash",
+        "loser",
+        "dumbass"
+      ]
+    },
+    "hate_speech": {
+      "label": "Ujaran kebencian",
+      "enabled": true,
+      "words": [
+        "nigger",
+        "nigga",
+        "faggot",
+        "retard",
+        "kafir",
+        "cina lu",
+        "monyet lu",
+        "cacat lu",
+        "kill yourself",
+        "kys"
+      ]
+    },
+    "slang_ekspresi_ringan": {
+      "label": "Slang ringan (anjir, anjay, dll.)",
+      "enabled": true,
+      "words": [
+        "anjir",
+        "anjay",
+        "jir",
+        "anjer",
+        "anj",
+        "bjir",
+        "njir",
+        "cok",
+        "cuk"
+      ]
+    },
+    "custom_blacklist": {
+      "label": "Custom blacklist",
+      "enabled": true,
+      "words": [
+        "kompetitor",
+        "shopee",
+        "tokopedia"
+      ]
+    }
+  }
+}
